@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Web App</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#4facfe,#c300fe);
+            height:100vh;
+        }
+
+        /* Navbar */
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 60px;
+            color:white;
+        }
+
+        nav h2{
+            letter-spacing:1px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:30px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+        }
+
+        /* Hero Section */
+
+        .hero{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:80vh;
+            text-align:center;
+            color:white;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:18px;
+            margin-bottom:30px;
+        }
+
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .btn{
+            padding:12px 30px;
+            border:none;
+            border-radius:25px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .login{
+            background:white;
+            color:#4facfe;
+        }
+
+        .signup{
+            background:#2c3e50;
+            color:white;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+        }
+
+        footer{
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>MyApp</h2>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/view/login">Login</a></li>
+        <li><a href="/view/signup">Signup</a></li>
+    </ul>
+
+</nav>
+
+
+<div class="hero">
+
+    <div>
+
+        <h1>Welcome to My Web Application</h1>
+
+        <p>login or sign up to get full access</p>
+
+        <div class="buttons">
+
+            <a href="/view/login">
+                <button class="btn login">Login</button>
+            </a>
+
+            <a href="/view/signup">
+                <button class="btn signup">Signup</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 MyApp. All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
